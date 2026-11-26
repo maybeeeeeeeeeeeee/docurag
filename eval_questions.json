@@ -1,0 +1,22 @@
+[
+ {"q": "How is indirect light approximated in the third illumination model?", "must_contain": "virtual point light"},
+ {"q": "What illuminance limit applies to works on paper?", "must_contain": "50 lux"},
+ {"q": "Which statistical test compares the three models?", "must_contain": "Friedman"},
+ {"q": "How is the order of conditions counterbalanced?", "must_contain": "Latin square"},
+ {"q": "How many participants are planned for the study?", "must_contain": "N = 18"},
+ {"q": "What questionnaire measures workload?", "must_contain": "NASA-TLX"},
+ {"q": "Which questionnaire checks cybersickness?", "must_contain": "Simulator Sickness"},
+ {"q": "How do you open LumenLab in a Quest headset?", "must_contain": "GitHub Pages"},
+ {"q": "What is the formula for illuminance on an exhibit?", "must_contain": "cos"},
+ {"q": "What does the participant do in the match reference task?", "must_contain": "reproduce"},
+ {"q": "What are the limits of the one-bounce approximation?", "must_contain": "glossy"},
+ {"q": "How are survey answers normalised before matching?", "must_contain": "Arabizi"},
+ {"q": "What weights does the NomenCode fusion use?", "must_contain": "0.6"},
+ {"q": "What Top-1 accuracy did the full nomenclature reach?", "must_contain": "90 %"},
+ {"q": "Why does NomenCode run offline?", "must_contain": "public administration"},
+ {"q": "How many professions are in the official nomenclature?", "must_contain": "4 052"},
+ {"q": "Which descriptor uses distances between random point pairs?", "must_contain": "D2"},
+ {"q": "How is sensor noise added to the point clouds?", "must_contain": "sensor noise"},
+ {"q": "Which classifier is used for the point clouds?", "must_contain": "random forest"},
+ {"q": "What colour temperature range can spotlights use?", "must_contain": "2200"}
+]
